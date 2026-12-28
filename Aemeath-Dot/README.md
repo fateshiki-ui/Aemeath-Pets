@@ -1,35 +1,31 @@
 # Aemeath Dot
 
-![Motion](preview.gif) ![First frame](preview.png)
+**AI 創作 · AI-generated artwork · AIによる創作**
 
-## 繁體中文
+這兩款造型使用 AI 製作，靈感來自《鳴潮》的愛彌斯。歡迎下載使用！  
+These AI-created designs are inspired by Aemeath from Wuthering Waves. Enjoy!  
+『鳴潮』のエイメスをモチーフに、AIを使って制作しました。自由にダウンロードしてお楽しみください。
 
-1. 解壓縮 ZIP，找到同一資料夾內的 **spritesheet.png**。下圖是完整圖集的縮圖。
-2. 在支援 Pets 的 ChatGPT 工作模式中附上 **spritesheet.png**，輸入「請直接用這張完整圖集建立名為 Aemeath Dot 的寵物，保留原圖，不重新生成，並切換使用。」
-3. 確認名稱和外觀與上方預覽一致。若要切回，請要求切換到原寵物的名稱。
+![Preview](preview.gif)
 
-## English
+## 安裝方式 · Installation · インストール
 
-1. Extract the ZIP. Find **spritesheet.png**, the full sheet shown below.
-2. Attach it in ChatGPT Work mode with Pets enabled. Ask “Create and select a pet named Aemeath Dot using this exact sprite sheet without regenerating it.”
-3. Compare the selected pet with the preview above. To switch back, ask for your previous pet by name.
+把下載的 ZIP 拖進支援 Pets 的 ChatGPT 對話，貼上對應的一句話即可。若 ChatGPT 無法讀取 ZIP，解壓後改傳 **spritesheet.png**。
 
-## 日本語
+Upload the ZIP to a ChatGPT conversation with Pets enabled and send the matching prompt. If the ZIP cannot be read, extract it and upload **spritesheet.png** instead.
 
-1. ZIP を展開し、下の見本と同じ **spritesheet.png** を探します。
-2. Pets が使える ChatGPT の作業モードに画像を添付し、「この画像を再生成せず、そのまま使って Aemeath Dot というペットを作成し、切り替えてください」と依頼します。
-3. 上の見本と名前や姿を照合します。元に戻すには、以前のペット名を指定して切り替えます。
+Pets が使える ChatGPT に ZIP を添付し、該当する文を送ってください。ZIP を読み込めない場合は、展開して **spritesheet.png** を添付してください。
 
-<img src="spritesheet.png" width="288" alt="spritesheet.png · 8 × 11">
+### Aemeath Dot
 
-**PNG** · 1536 × 2288 · 192 × 208 px / frame
+> 請用附件中的 spritesheet.png 原圖，幫我安裝並啟用「Aemeath Dot」作為我的Dot 半身形象，不用重新生成。
 
-匯入用的是完整 PNG。GIF 和 preview.png 僅供預覽。pet.json 是描述檔。  
-Use the full PNG for import. The GIF and preview.png are previews. pet.json contains metadata.  
-取り込みには全体の PNG を使います。GIF と preview.png は見本、pet.json は説明用です。
+> Please install and activate Aemeath Dot as my Dot using the attached spritesheet.png without regenerating it.
 
-### 非官方二次創作 · Unofficial fan work · 非公式の二次創作
+> 添付の spritesheet.png を再生成せず、そのまま使って「Aemeath Dot」をDot 用の上半身アバターとして登録し、切り替えてください。
 
-角色原型為《鳴潮》的愛彌斯。原作角色及相關權利歸各自權利人所有。本專案未獲官方背書，請勿將私人下載連結或檔案轉發至公開平台。  
-Based on Aemeath from Wuthering Waves. All rights to the original character belong to their respective owners. No official endorsement is implied. Please keep the files and links private.  
-『鳴潮』のエイメスを題材としたファン作品です。原作の権利は各権利者に帰属します。公式の公認を受けたものではありません。ファイルやリンクの一般公開はお控えください。
+<img src="spritesheet.png" width="240" alt="spritesheet.png">
+
+非官方二次創作，原作角色及相關權利歸各自權利人所有。  
+Unofficial fan work. Rights to the original character belong to their respective owners.  
+非公式のファン作品です。原作キャラクターの権利は各権利者に帰属します。
